@@ -1,0 +1,2 @@
+- Built a process automation analysis project to estimate manual workload, error-rate exposure, and time-savings potential across operational workflows.
+- Used SQL and business logic to rank processes by automation feasibility and expected monthly efficiency gains.
